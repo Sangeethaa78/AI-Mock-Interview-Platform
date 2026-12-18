@@ -3,7 +3,7 @@
 
 **InterviewMate AI** is a web-based mock interview practice platform designed to help students, fresh graduates, and job seekers improve their interview skills, build confidence, and prepare for career opportunities.
 
-**Live Demo:** 
+**Live Demo:https://vercel.com/sangee6/ai-mock-interview-platform** 
 
 
 ---
@@ -58,8 +58,7 @@ AI-Mock-Interview-Platform/
 ##  Live Demo
 
 Visit the deployed application:
-
- https://interviewmate-ai-red.vercel.app/
+https://vercel.com/sangee6/ai-mock-interview-platform
 
 ## Current Project Limitations
 
